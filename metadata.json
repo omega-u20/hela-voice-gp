@@ -1,0 +1,6 @@
+{
+  "name": "HelaVoice",
+  "description": "Sinhala text-to-speech synthesizer and audio transcriber studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
